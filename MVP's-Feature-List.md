@@ -49,6 +49,20 @@
 
 ## 4 . Search
 
-* R1: Users be able to search for stock by code or stock name.
+* R1: Users be able to search for stock by code or stock name (GET with query parameters).
 
 * R2: Users should be able to view the results of their search.
+
+## 5 . Option orders
+
+* C: Users should be able to create a new order of options.
+
+* R: Users should be able to view orders of options.
+
+* U: Users should be able to update orders of orders (only for pending limit orders).
+
+  * Update limit price of orders.
+
+  * Update number of stock purchase.
+
+* D: Users should be able to delete/cancel orders of options.
