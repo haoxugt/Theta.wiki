@@ -7,5 +7,6 @@
 * R: Users should be able to view portfolios and stocks.
 
 * U: Users should be able to update their portfolio.
+
   ** Add/remove stocks to portfolio
 
