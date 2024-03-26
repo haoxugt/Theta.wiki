@@ -1,13 +1,18 @@
 # Wireframes
 
+## Loading page
 ![Loading page]
 
+## Login/signup page
 ![Login/signup page]
 
+## Home page
 ![Home page]
 
+## Watchlist page
 ![Watchlist page]
 
+## Account page
 ![Account page]
 
 
