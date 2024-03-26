@@ -12,8 +12,8 @@
 | password    | varchar   | not null                  |
 | first_name  | varchar   | not null                  |
 | last_name   | varchar   | not null                  |
-| created-at  | timestamp | not null                  |
-| updated-at  | timestamp | not null                  |
+| created_at  | timestamp | not null                  |
+| updated_at  | timestamp | not null                  |
 
 ## `portfolios`
 
@@ -22,9 +22,9 @@
 | id          | integer   | not null, primary key |
 | title       | varchar   | not null              |
 | cash        | float     | not null              |
-| **user_id**     | integer   | not null, foreign key |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| **user_id** | integer   | not null, foreign key |
+| created_at  | timestamp | not null              |
+| updated_at  | timestamp | not null              |
 
 * `user_id` references `users` table
 
@@ -59,7 +59,7 @@
 | **stock_id**     | integer   | not null, foreign key |
 | **portfolio_id** | integer   | not null, foreign key |
 | shares           | integer   | not null              |
-| created-at       | datetime  | not null              |
+| created_at       | timestamp | not null              |
 
 * `stock_id` references `stocks` table
 * `portfolio_id` references `portfolios` table
@@ -76,7 +76,7 @@
 | *trading_type*   | integer   | not null              |
 | *expiration*     | timestamp | not null              |
 | pending          | bool      | not null              |
-| created-at       | datetime  | not null              |
+| created_at       | timestamp | not null              |
 
 * `stock_id` references `stocks` table
 * `portfolio_id` references `portfolios` table
@@ -90,8 +90,8 @@
 | id           | integer   | not null, primary key |
 | name         | varchar   | not null              |
 | **stock_id** | integer   | not null, foreign key |
-| created-at   | datetime  | not null              |
-| updated-at   | datetime  | not null              |
+| created_at   | timestamp | not null              |
+| updated_at   | timestamp | not null              |
 
 * `stock_id` references `stocks` table
 
