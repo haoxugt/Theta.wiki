@@ -1,13 +1,14 @@
 # Wireframes
-[Loading page]
 
-[Login/signup page]
+![Loading page]
 
-[Home page]
+![Login/signup page]
 
-[Watchlist page]
+![Home page]
 
-[Account page]
+![Watchlist page]
+
+![Account page]
 
 
 
