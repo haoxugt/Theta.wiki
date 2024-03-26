@@ -10,6 +10,8 @@ This a project to clone Robinhood as a stock trading application.
 
 [User Stories]
 
+[Wireframes]
+
 
 
 
@@ -22,3 +24,4 @@ This a project to clone Robinhood as a stock trading application.
 [Database Schema]: https://github.com/haoxugt/Theta/wiki/Database-schema
 [MVP's Feature List]: https://github.com/haoxugt/Theta/wiki/MVP's-Feature-List
 [User Stories]: https://github.com/haoxugt/Theta/wiki/User-Stories
+[Wireframes]: https://github.com/haoxugt/Theta/wiki/Wireframes
