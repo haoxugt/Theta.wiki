@@ -12,8 +12,8 @@
 | password    | varchar   | not null                  |
 | first_name  | varchar   | not null                  |
 | last_name   | varchar   | not null                  |
-| created-at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| created-at  | timestamp | not null                  |
+| updated-at  | timestamp | not null                  |
 
 ## `portfolios`
 
