@@ -44,7 +44,7 @@
   * When I'm on the `/retirement` page::
     * I can click `Get started` button to create a new portfolio.
 
-### R: Viewing portfolios/stocks
+### R: View portfolios/stocks
 
 * As a logged in user, I want to be able to view my portfolio of invests.
   * When I'm on the `/` page:
@@ -52,13 +52,35 @@
     * I can view the total amount of my portfolio changing with duration.
     * I can view my current holding stocks in a list and their prices changing with time period.
 
-### U: Updating portfolio
+### U: Update portfolio
 
 * Add Stocks to portfolio by purchasing
 
   * As a logged in user, I would be able to add new stocks by making an order purchase.
     * When the purchase order is complete:
       * I can see the stock is added into my portfolio.
+
+* Delete Stocks from portfolio by selling
+
+  * As a logged in user, I would be able to remove stocks by making a selling order.
+    * When the selling order is complete:
+      * I can see the stock is removed from my portfolio.
+
+* Update stock shares from portfolio by selling
+
+  * As a logged in user, I would be able to change stocks by making a new order.
+    * When the order is complete:
+      * I can see the stock shares are changed in my portfolio.
+
+* Update portfolio information
+    * As a logged in user, I would be able to change portfolio information when I am on the `/users/current/investing` page.
+      * I can update information/cash of current portfolio, and maker transfer between two portfolios.
+
+### D: Delete portfolio
+
+* As a logged in user, I would be able to delete my retirement portfolio by clicking delete button.
+  * When I'm on the /retirement pages:
+    * If the current amount of portfolio is 0, I can click "delete" to delete this retirement plan.
 
 ## Watchlists
 
@@ -68,7 +90,7 @@
   * When I'm on the `/` page::
     * I can click `+` button on lists sidebar to create a new watchlist.
 
-### R: Viewing Watchlists
+### R: View Watchlists
 
 * As a logged in user, I want to be able to view my watchlists of stocks.
   * When I'm on the `/` page:
@@ -78,14 +100,25 @@
   * When I'm on the `/watchlists/:watchlistsId` page:
     * I can view the details of specific watchlists.
 
-### Update watchlists
+### U: Update watchlists
 
-  - As a logged in user, I would be able to, add/remove stocks to watchlists.
+  * As a logged in user, I would be able to add/remove stocks to/from watchlists.
+
     * As a logged in user, I would be able to add stocks into my watchlists.
       * When I'm on the `/stocks/:stockId` page:
-      * I can click `Add to Lists` button to add current stock into watchlists.
-    * When the purchase order is complete:
-      * I can see the stock is added into my portfolio.
+        * I can click `Add to Lists` button to add current stock into watchlists.
+
+    * As a logged in user, I would be able to remove stocks from my watchlists.
+      * When I'm on the `/watchlists/:watchlistId` page:
+        * I can click `x` button to delete the stock from my watchlist.
+
+  * As a logged in user, I would be able to update information of watchlists.
+     * When I'm on the `/` page:
+       * I can click `...` button to choose to rename my watchlist.
+
+### U: Delete watchlists
+* As a logged in user, I would be able to add/remove stocks to/from watchlists, when I'm on the `/` page:.
+  * I can click `...` button to choose to delete my watchlist.
 
 ## Orders
 
