@@ -22,7 +22,7 @@
 | id          | integer   | not null, primary key |
 | title       | varchar   | not null              |
 | cash        | float     | not null              |
-| user_id     | integer   | not null, foreign key |
+| **user_id**     | integer   | not null, foreign key |
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
@@ -31,52 +31,70 @@
 
 ## `stocks`
 
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| id           | integer   | not null, primary key |
-| name         | varchar   | not null              |
-| code         | varchar   | not null              |
-| shares       | integer   | not null              |
-| high_52wk    | float     | not null              |
-| low_52wk     | float     | not null              |
-| market_cap   | float     | not null              |
-| pe_ratio     | float     | not null              |
-| high_today   | float     | not null              |
-| low_today    | float     | not null              |
-| open_price   | float     | not null              |
-| volume       | float     | not null              |
-| portfolio_id | float     | not null              |
-
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| name             | varchar   | not null              |
+| code             | varchar   | not null              |
+| shares           | integer   | not null              |
+| high_52wk        | float     | not null              |
+| low_52wk         | float     | not null              |
+| market_cap       | float     | not null              |
+| pe_ratio         | float     | not null              |
+| high_today       | float     | not null              |
+| low_today        | float     | not null              |
+| open_price       | float     | not null              |
+| volume           | float     | not null              |
+| **portfolio_id** | float     | not null              |
 
 
 * `portfolio_id` references `portfolios` table
 
 
-## `likes`
+## `market_orders`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| song_id     | integer   | not null, foreign key |
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| **stock_id**     | integer   | not null, foreign key |
+| **portfolio_id** | integer   | not null, foreign key |
+| shares           | integer   | not null              |
+| created-at       | datetime  | not null              |
 
-* `user_id` references `users` table
-* `song_id` references `songs` table
+* `stock_id` references `stocks` table
+* `portfolio_id` references `portfolios` table
 
+## `limit_orders`
 
-<!-- ## `playlists`
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| **stock_id**     | integer   | not null, foreign key |
+| **portfolio_id** | integer   | not null, foreign key |
+| shares           | integer   | not null              |
+| limit_price      | float     | not null              |
+| *trading_type*   | integer   | not null              |
+| *expiration*     | timestamp | not null              |
+| pending          | bool      | not null              |
+| created-at       | datetime  | not null              |
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| playlist_name| varchar  | not null              |
-| creator_id  | integer   | not null, foreign key |
-| song_id     | integer   | not null, foreign key |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+* `stock_id` references `stocks` table
+* `portfolio_id` references `portfolios` table
+* `trading_type = 1` refers to *day* trade, so `expiration` will be closing time of the current day;
+  `trading_type = 2` refers to *good untill canceled* trade, so `expiration` will be up to 90 days from the current day;
 
-* `creator_id` references `users` table
-* `song_id` references `songs` table -->
+## `watchlists`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| name         | varchar   | not null              |
+| **stock_id** | integer   | not null, foreign key |
+| created-at   | datetime  | not null              |
+| updated-at   | datetime  | not null              |
+
+* `stock_id` references `stocks` table
+
 
 
 
