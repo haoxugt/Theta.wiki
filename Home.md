@@ -12,4 +12,4 @@ This a project to clone Robinhood as a stock trading application.
 
 
 
-[Installation]: [https://github.com/haoxugt/Theta/wiki/Installation]
+[Installation]: https://github.com/haoxugt/Theta/wiki/Installation
