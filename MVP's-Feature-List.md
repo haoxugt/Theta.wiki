@@ -8,5 +8,5 @@
 
 * U: Users should be able to update their portfolio.
 
-  ** Add/remove stocks to portfolio
+  * Add/remove stocks to portfolio
 
