@@ -53,7 +53,7 @@
 
 * R2: Users should be able to view the results of their search.
 
-## 5 . Option orders
+## 5 . Bonus: Option orders
 
 * C: Users should be able to create a new order of options.
 
