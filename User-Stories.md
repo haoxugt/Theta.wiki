@@ -124,11 +124,11 @@
 
 ### Create a new order
 
-* As a logged in user, I would be able to create a new watchlist.
-  * When I'm on the `/` page::
-    * I can click `+` button on lists sidebar to create a new watchlist.
+* As a logged in user, I would be able to create a new order.
+  * When I'm on the `/stock/:stockId` page::
+    * I can enter the order information to create a new order.
 
-### Viewing Orders/Transactions
+### View Orders/Transactions
 
 * As a logged in user, I want to be able to view the history of orders.
   * When I'm on the `/orders` page:
@@ -143,6 +143,18 @@
     * I can click each order to view the details.
   * When I'm on the `/users/current/history` page:
     * I can click each order to view the details.
+
+
+### Update Orders/Transactions (only for pending limit orders)
+
+* As a logged in user, I would be able to update stocks when I'm on the `\orders\:orderId\edit` page:
+  * I can update limit price and/or shares of stocks.
+
+### Delete Orders/Transactions (only for pending limit orders)
+
+* As a logged in user, I would be able to delete stocks when I'm on the `\orders\:orderId` page:
+  * I can click `cancel` button to delete this order.
+
 
 ## Search
 
