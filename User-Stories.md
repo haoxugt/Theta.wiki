@@ -74,7 +74,7 @@
 
 * Update portfolio information
     * As a logged in user, I would be able to change portfolio information when I am on the `/users/current/investing` page.
-      * I can update information/cash of current portfolio, and maker transfer between two portfolios.
+      * I can update information/cash of current portfolio, and maker transfer for portfolios.
 
 ### D: Delete portfolio
 
