@@ -14,8 +14,6 @@
 
   * Update information/cash of portfolios.
 
-  * Transaction between portfolios.
-
 * D: Users should be able to delete their portfolio (retirement plan).
 
 
